@@ -1,0 +1,186 @@
+
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICA FOOTBALL HUB</title>
+<style>
+    body {
+        background-color: #f0f2f5;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    h1 {
+        color: #008000;
+    }
+
+    p {
+        color: #333333;
+        font-size: 18px;
+    }
+.bouton {
+    background-color: #008000;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+}
+nav {
+    background-color: #008000;
+    padding: 15px;
+}
+
+nav a {<
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+      }
+.banniere {
+    background-color: #064e2b;
+    color: white;
+    padding: 40px 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.banniere h1 {
+    color: white;
+    font-size: 28px;
+}
+
+.banniere h2 {
+    font-size: 20px;
+}
+.conteneur-clubs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.carte {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+.recherche {
+    background-color: white;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.recherche input {
+    padding: 12px;
+    width: 85%;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.recherche button {
+    background-color: #008000;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="clubs.html">Clubs</a>
+    <a href="#">Joueurs</a>
+    <a href="#">Actualités</a>
+<a href="categories.html">Catégories</a>
+</nav>
+<section class="banniere">
+    <h1>AFRICA FOOTBALL HUB</h1>
+    <h2>Le football africain, connecté au monde.</h2>
+    <p>Clubs, joueurs, talents et opportunités : tout le football africain au même endroit.</p>
+</section>
+
+<section class="recherche">
+    <h2>Rechercher un club</h2>
+
+    <input
+        type="text"
+        id="rechercheClub"
+        placeholder="Exemple : Essos United"
+    >
+
+    <button onclick="rechercherClub()">
+        Rechercher
+    </button>
+
+    <p id="resultatRecherche"></p>
+</section>
+<button onclick="saluer()">Découvrir notre plateforme</button>
+    <p>Le football africain, connecté au monde.</p>
+
+    <h2>Nos services</h2>
+
+    <p>Gestion des clubs de football.</p>
+
+    <p>Gestion des profils des joueurs.</p>
+
+<a href="clubs.html" class="bouton">Découvrir les clubs</a>
+<h2>Découvrez les clubs africains</h2>
+<p id="message">Bienvenue dans l'univers du football africain !</p>
+
+<button onclick="changerMessage()">Clique ici</button>
+<div class="conteneur-clubs">
+
+    <div class="carte">
+        <h3>ESSOS UNITED</h3>
+
+        <p>Cameroun 🇨🇲</p>
+
+        <p>Club pilote de démonstration</p>
+
+        <a href="clubs.html" class="bouton">
+            Découvrir la fiche
+        </a>
+    </div>
+
+</div>
+<script>
+    function saluer() {
+        alert("Bienvenue sur AFRICA FOOTBALL HUB !");
+    }
+function changerMessage() {
+    document.getElementById("message").innerHTML =
+    "AFRICA FOOTBALL HUB : le football africain à portée de main !";
+}
+function afficherClub() {
+    document.getElementById("info-club").innerHTML =
+    "Bienvenue dans la fiche du Canon Sportif de Yaoundé. Retrouvez ici ses joueurs, ses résultats et ses actualités.";
+  }
+
+function rechercherClub() {
+    let nom = document.getElementById("rechercheClub").value.trim().toLowerCase();
+
+    if (nom.includes("essos")) {
+        window.location.href = "clubs.html";
+    } else {
+        document.getElementById("resultatRecherche").innerHTML =
+        "Aucun club trouvé. Vérifiez le nom saisi.";
+    }
+}
+</script>
+
+</body>
+</html>
